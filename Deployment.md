@@ -1,0 +1,1 @@
+To update the image on the docker hub : `docker build -t <username>/<repository> -f Dockerfile.prod .`
