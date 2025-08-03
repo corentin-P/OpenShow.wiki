@@ -7,19 +7,20 @@ You'll need to create a folder on your local machine (or container) to update ma
 ## Steps : 
 
 1. Clone the Original Repository as a Bare Mirror
+
 `git clone --mirror https://github.com/corentin-P/Portfolio.git`
 
 2. Create a repository on your github account
 
 3. Push the Mirror to Your GitHub Repository
-`
+```
 cd abc-repo.git
 git remote set-url --push origin https://github.com/your-username/mirror-repo.git
 git push --mirror
-`
+```
 
 4. Fetch Updates from the Original Repository
-`
+```
 git fetch -p origin
 git push --mirror
-`
+```
