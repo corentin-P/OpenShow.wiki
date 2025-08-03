@@ -1,4 +1,4 @@
-You can follow this tutorial : https://medium.com/@paul.pietzko/mirroring-a-github-repository-keep-your-fork-updated-automatically-3dcc199b647c
+You can follow this [tutorial](https://medium.com/@paul.pietzko/mirroring-a-github-repository-keep-your-fork-updated-automatically-3dcc199b647c)
 
 # Sum-up : 
 
