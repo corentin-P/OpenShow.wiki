@@ -8,7 +8,7 @@ You'll need to create a folder on your local machine (or container) to update ma
 
 1. Clone the Original Repository as a Bare Mirror
 
-`git clone --mirror https://github.com/corentin-P/Portfolio.git`
+```git clone --mirror https://github.com/corentin-P/Portfolio.git```
 
 2. Create a repository on your github account
 
