@@ -21,5 +21,7 @@ git branch -u upstream/<main_branch_of_your_repository>
 ```
 7. Pull changes
 ```bash
+git config pull.rebase <true(rebase) or false(merge)>
 git pull
 ```
+8. Continue the rebase until it's finished & resolve conflicts
