@@ -1,1 +1,1 @@
-To add a page, you'll need to create a new view. That's all ! 
+To add a page, you'll need to create a new view and add it to the router. That's all ! 
